@@ -1,0 +1,16 @@
+<div class="container py-4">
+    <h2 class="mb-4 fw-bold">Product Catalog</h2>
+    <div class="row">
+        <div class="col-md-4 mb-4" *ngFor="let product of products">
+            <div class="card h-100 border-0 shadow-sm">
+                <img [src]="product.image_url || 'https://via.placeholder.com/300'" class="card-img-top"
+                    alt="{{product.name}}">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">{{product.name}}</h5>
+                    <p class="card-text text-muted">${{product.price}}</p>
+                    <a routerLink="/order" class="btn btn-dark w-100">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

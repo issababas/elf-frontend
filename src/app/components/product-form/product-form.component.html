@@ -1,0 +1,22 @@
+<div class="container py-4">
+    <h2 class="mb-4 fw-bold">Add New Product</h2>
+    <form (ngSubmit)="onSubmit()" #productForm="ngForm">
+        <div class="mb-3">
+            <label class="form-label">Product Name</label>
+            <input type="text" class="form-control" [(ngModel)]="product.name" name="name" required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Price</label>
+            <input type="number" class="form-control" [(ngModel)]="product.price" name="price" required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Image URL</label>
+            <input type="text" class="form-control" [(ngModel)]="product.image_url" name="image_url">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Category ID</label>
+            <input type="number" class="form-control" [(ngModel)]="product.category_id" name="category_id" required>
+        </div>
+        <button type="submit" class="btn btn-dark" [disabled]="!productForm.form.valid">Add Product</button>
+    </form>
+</div>

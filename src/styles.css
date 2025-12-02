@@ -1,0 +1,98 @@
+/* e.l.f. Premium Design System */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap');
+
+:root {
+    --elf-black: #121212;
+    --elf-white: #ffffff;
+    --elf-pink: #f2a9bb;
+    --elf-pink-dark: #d68a9c;
+    --elf-green: #a8d08d;
+    --elf-gray: #f8f9fa;
+    --elf-text: #333333;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--elf-text);
+    background-color: var(--elf-white);
+    overflow-x: hidden;
+    /* Prevent horizontal scroll from animations */
+}
+
+/* Premium Buttons */
+.btn-primary {
+    background-color: var(--elf-black);
+    border: 1px solid var(--elf-black);
+    color: var(--elf-white);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 12px 30px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    border-radius: 0;
+    /* Sharp edges for luxury feel */
+}
+
+.btn-primary:hover {
+    background-color: var(--elf-white);
+    color: var(--elf-black);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-dark {
+    background-color: var(--elf-black);
+    border: 1px solid var(--elf-black);
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-dark:hover {
+    background-color: #333;
+    transform: scale(1.02);
+}
+
+/* Typography Utilities */
+.text-pink {
+    color: var(--elf-pink) !important;
+}
+
+.bg-pink {
+    background-color: var(--elf-pink) !important;
+}
+
+.fw-bold {
+    font-weight: 700 !important;
+}
+
+.fw-light {
+    font-weight: 300 !important;
+}
+
+/* Card Styling */
+.card {
+    border: none;
+    border-radius: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: var(--elf-white);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Form Styling */
+.form-control {
+    border-radius: 0;
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--elf-black);
+}
